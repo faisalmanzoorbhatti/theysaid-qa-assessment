@@ -1,0 +1,28 @@
+{
+  "name": "theysaid-qa-assessment",
+  "version": "2.0.0",
+  "description": "End-to-end Playwright TypeScript QA automation suite for TheySaid AI Projects, Teach AI uploads, and publishing flows.",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:e2e": "playwright test tests/e2e-assessment.spec.ts --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "auth:setup": "playwright test --project=setup",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa-automation",
+    "e2e-testing",
+    "page-object-model"
+  ],
+  "author": "Faisal Manzoor Bhatti",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2"
+  }
+}
